@@ -1,7 +1,6 @@
 # Mobiqon — MobileDev Studio
 
 [![License: MIT](https://img.shields.io/github/license/AnandShah10/Mobiqon)](https://github.com/AnandShah10/Mobiqon/blob/main/LICENSE)
-[![GitHub release](https://img.shields.io/github/v/release/AnandShah10/Mobiqon?include_prereleases)](https://github.com/AnandShah10/Mobiqon/releases)
 [![GitHub stars](https://img.shields.io/github/stars/AnandShah10/Mobiqon?style=social)](https://github.com/AnandShah10/Mobiqon/stargazers)
 [![GitHub issues](https://img.shields.io/github/issues/AnandShah10/Mobiqon)](https://github.com/AnandShah10/Mobiqon/issues)
 [![GitHub last commit](https://img.shields.io/github/last-commit/AnandShah10/Mobiqon)](https://github.com/AnandShah10/Mobiqon/commits/main)
