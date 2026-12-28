@@ -1,0 +1,549 @@
+{
+  "name": "mobiqon",
+  "displayName": "Mobiqon - MobileDev Studio",
+  "description": "All-in-One Mobile App Development Environment for Visual Studio Code. Supports Android, iOS, Flutter, React Native, Expo, .NET MAUI, and more.",
+  "version": "0.6.0",
+  "publisher": "AnandShah",
+  "author": {
+    "name": "Anand Shah"
+  },
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other",
+    "Debuggers",
+    "Programming Languages",
+    "Snippets",
+    "Testing"
+  ],
+  "keywords": [
+    "mobile",
+    "android",
+    "ios",
+    "flutter",
+    "react-native",
+    "expo",
+    "maui",
+    "kotlin",
+    "swift",
+    "dart"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "mobiqon.openDashboard",
+        "title": "Open Dashboard",
+        "category": "Mobiqon",
+        "icon": "$(home)"
+      },
+      {
+        "command": "mobiqon.createProject",
+        "title": "Create New Mobile Project",
+        "category": "Mobiqon",
+        "icon": "$(add)"
+      },
+      {
+        "command": "mobiqon.openProject",
+        "title": "Open Existing Project",
+        "category": "Mobiqon",
+        "icon": "$(folder-opened)"
+      },
+      {
+        "command": "mobiqon.refreshEnvironment",
+        "title": "Refresh Environment Detection",
+        "category": "Mobiqon",
+        "icon": "$(refresh)"
+      },
+      {
+        "command": "mobiqon.showEnvironmentReport",
+        "title": "Show Environment Report",
+        "category": "Mobiqon",
+        "icon": "$(info)"
+      },
+      {
+        "command": "mobiqon.openSettings",
+        "title": "Open Mobiqon Settings",
+        "category": "Mobiqon",
+        "icon": "$(gear)"
+      },
+      {
+        "command": "mobiqon.refreshProjects",
+        "title": "Refresh Detected Projects",
+        "category": "Mobiqon",
+        "icon": "$(refresh)"
+      },
+      {
+        "command": "mobiqon.build",
+        "title": "Build Project",
+        "category": "Mobiqon",
+        "icon": "$(package)"
+      },
+      {
+        "command": "mobiqon.listDevices",
+        "title": "List Devices",
+        "category": "Mobiqon",
+        "icon": "$(device-mobile)"
+      },
+      {
+        "command": "mobiqon.startDebug",
+        "title": "Start Debug Session",
+        "category": "Mobiqon",
+        "icon": "$(debug-start)"
+      },
+      {
+        "command": "mobiqon.flutter.pubGet",
+        "title": "Flutter: Pub Get",
+        "category": "Mobiqon"
+      },
+      {
+        "command": "mobiqon.flutter.doctor",
+        "title": "Flutter: Doctor",
+        "category": "Mobiqon"
+      },
+      {
+        "command": "mobiqon.flutter.run",
+        "title": "Flutter: Run",
+        "category": "Mobiqon"
+      },
+      {
+        "command": "mobiqon.android.logcat",
+        "title": "Android: Logcat",
+        "category": "Mobiqon"
+      },
+      {
+        "command": "mobiqon.rn.runAndroid",
+        "title": "React Native / Expo: Run Android",
+        "category": "Mobiqon"
+      },
+      {
+        "command": "mobiqon.rn.runIos",
+        "title": "React Native: Run iOS",
+        "category": "Mobiqon"
+      },
+      {
+        "command": "mobiqon.expo.start",
+        "title": "Expo: Start",
+        "category": "Mobiqon"
+      },
+      {
+        "command": "mobiqon.ios.simulators",
+        "title": "iOS: List / Boot Simulator",
+        "category": "Mobiqon"
+      },
+      {
+        "command": "mobiqon.devices.refresh",
+        "title": "Refresh Devices",
+        "category": "Mobiqon",
+        "icon": "$(refresh)"
+      },
+      {
+        "command": "mobiqon.devices.startAvd",
+        "title": "Start Android Emulator",
+        "category": "Mobiqon",
+        "icon": "$(vm)"
+      },
+      {
+        "command": "mobiqon.devices.startAvdByName",
+        "title": "Start AVD by Name",
+        "category": "Mobiqon"
+      },
+      {
+        "command": "mobiqon.devices.bootSimulator",
+        "title": "Boot iOS Simulator",
+        "category": "Mobiqon"
+      },
+      {
+        "command": "mobiqon.devices.shutdownSimulator",
+        "title": "Shutdown iOS Simulator",
+        "category": "Mobiqon"
+      },
+      {
+        "command": "mobiqon.build.interactive",
+        "title": "Build Project (Interactive)",
+        "category": "Mobiqon",
+        "icon": "$(package)"
+      },
+      {
+        "command": "mobiqon.build.history",
+        "title": "Show Build History",
+        "category": "Mobiqon"
+      },
+      {
+        "command": "mobiqon.ai.explain",
+        "title": "AI: Explain Code",
+        "category": "Mobiqon"
+      },
+      {
+        "command": "mobiqon.ai.fix",
+        "title": "AI: Fix Code",
+        "category": "Mobiqon"
+      },
+      {
+        "command": "mobiqon.ai.refactor",
+        "title": "AI: Refactor Code",
+        "category": "Mobiqon"
+      },
+      {
+        "command": "mobiqon.ai.generate",
+        "title": "AI: Generate Code",
+        "category": "Mobiqon"
+      },
+      {
+        "command": "mobiqon.ai.tests",
+        "title": "AI: Generate Tests",
+        "category": "Mobiqon"
+      },
+      {
+        "command": "mobiqon.ai.review",
+        "title": "AI: Review Code",
+        "category": "Mobiqon"
+      },
+      {
+        "command": "mobiqon.ai.docs",
+        "title": "AI: Generate Docs",
+        "category": "Mobiqon"
+      },
+      {
+        "command": "mobiqon.ai.buildError",
+        "title": "AI: Explain Build Error",
+        "category": "Mobiqon"
+      },
+      {
+        "command": "mobiqon.ai.setApiKey",
+        "title": "AI: Set API Key",
+        "category": "Mobiqon"
+      },
+      {
+        "command": "mobiqon.ai.clearApiKey",
+        "title": "AI: Clear API Key",
+        "category": "Mobiqon"
+      },
+      {
+        "command": "mobiqon.testing.unit",
+        "title": "Testing: Run Unit Tests",
+        "category": "Mobiqon"
+      },
+      {
+        "command": "mobiqon.testing.integration",
+        "title": "Testing: Run Integration / Widget Tests",
+        "category": "Mobiqon"
+      },
+      {
+        "command": "mobiqon.testing.guide",
+        "title": "Testing: Show Guide",
+        "category": "Mobiqon"
+      },
+      {
+        "command": "mobiqon.deploy.guide",
+        "title": "Deployment: Show Guide",
+        "category": "Mobiqon"
+      },
+      {
+        "command": "mobiqon.deploy.consoles",
+        "title": "Deployment: Open Store Consoles",
+        "category": "Mobiqon"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "mobiqon",
+          "title": "Mobiqon",
+          "icon": "resources/icons/mobiqon.svg"
+        }
+      ]
+    },
+    "views": {
+      "mobiqon": [
+        {
+          "type": "webview",
+          "id": "mobiqon.dashboard",
+          "name": "Dashboard",
+          "icon": "$(home)"
+        },
+        {
+          "id": "mobiqon.projects",
+          "name": "Projects",
+          "icon": "$(folder)"
+        },
+        {
+          "id": "mobiqon.environment",
+          "name": "Environment",
+          "icon": "$(server-environment)"
+        },
+        {
+          "id": "mobiqon.devices",
+          "name": "Devices & Emulators",
+          "icon": "$(device-mobile)"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Mobiqon",
+      "properties": {
+        "mobiqon.enableAI": {
+          "type": "boolean",
+          "default": false,
+          "description": "Enable the optional AI Development Assistant."
+        },
+        "mobiqon.aiProvider": {
+          "type": "string",
+          "enum": [
+            "openai",
+            "xai",
+            "anthropic",
+            "gemini",
+            "local"
+          ],
+          "default": "xai",
+          "description": "Preferred AI provider (API key stored securely via SecretStorage)."
+        },
+        "mobiqon.aiModel": {
+          "type": "string",
+          "default": "",
+          "description": "Optional model override for the selected AI provider."
+        },
+        "mobiqon.androidSdkPath": {
+          "type": "string",
+          "default": "",
+          "description": "Custom path to Android SDK (leave empty for auto-detection)."
+        },
+        "mobiqon.flutterSdkPath": {
+          "type": "string",
+          "default": "",
+          "description": "Custom path to Flutter SDK (leave empty for auto-detection)."
+        },
+        "mobiqon.javaHome": {
+          "type": "string",
+          "default": "",
+          "description": "Custom JAVA_HOME (leave empty for auto-detection)."
+        },
+        "mobiqon.showWelcomeOnStartup": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the Mobiqon welcome / dashboard on startup."
+        },
+        "mobiqon.logLevel": {
+          "type": "string",
+          "enum": [
+            "error",
+            "warn",
+            "info",
+            "debug"
+          ],
+          "default": "info",
+          "description": "Logging verbosity for Mobiqon."
+        },
+        "mobiqon.aiLocalBaseUrl": {
+          "type": "string",
+          "default": "http://127.0.0.1:11434/v1",
+          "description": "Base URL for local OpenAI-compatible inference (Ollama, LM Studio, etc.)."
+        }
+      }
+    },
+    "menus": {
+      "view/title": [
+        {
+          "command": "mobiqon.refreshEnvironment",
+          "when": "view == mobiqon.environment",
+          "group": "navigation"
+        },
+        {
+          "command": "mobiqon.refreshProjects",
+          "when": "view == mobiqon.projects",
+          "group": "navigation"
+        },
+        {
+          "command": "mobiqon.createProject",
+          "when": "view == mobiqon.projects",
+          "group": "navigation"
+        },
+        {
+          "command": "mobiqon.openDashboard",
+          "when": "view == mobiqon.dashboard",
+          "group": "navigation"
+        },
+        {
+          "command": "mobiqon.devices.refresh",
+          "when": "view == mobiqon.devices",
+          "group": "navigation"
+        },
+        {
+          "command": "mobiqon.devices.startAvd",
+          "when": "view == mobiqon.devices",
+          "group": "navigation"
+        }
+      ],
+      "commandPalette": [
+        {
+          "command": "mobiqon.openDashboard"
+        },
+        {
+          "command": "mobiqon.createProject"
+        },
+        {
+          "command": "mobiqon.openProject"
+        },
+        {
+          "command": "mobiqon.refreshEnvironment"
+        },
+        {
+          "command": "mobiqon.refreshProjects"
+        },
+        {
+          "command": "mobiqon.showEnvironmentReport"
+        },
+        {
+          "command": "mobiqon.openSettings"
+        },
+        {
+          "command": "mobiqon.build"
+        },
+        {
+          "command": "mobiqon.listDevices"
+        },
+        {
+          "command": "mobiqon.startDebug"
+        },
+        {
+          "command": "mobiqon.flutter.pubGet"
+        },
+        {
+          "command": "mobiqon.flutter.doctor"
+        },
+        {
+          "command": "mobiqon.flutter.run"
+        },
+        {
+          "command": "mobiqon.android.logcat"
+        },
+        {
+          "command": "mobiqon.rn.runAndroid"
+        },
+        {
+          "command": "mobiqon.rn.runIos"
+        },
+        {
+          "command": "mobiqon.expo.start"
+        },
+        {
+          "command": "mobiqon.ios.simulators"
+        },
+        {
+          "command": "mobiqon.devices.refresh"
+        },
+        {
+          "command": "mobiqon.devices.startAvd"
+        },
+        {
+          "command": "mobiqon.devices.startAvdByName",
+          "when": "false"
+        },
+        {
+          "command": "mobiqon.devices.bootSimulator"
+        },
+        {
+          "command": "mobiqon.devices.shutdownSimulator"
+        },
+        {
+          "command": "mobiqon.build.interactive"
+        },
+        {
+          "command": "mobiqon.build.history"
+        },
+        {
+          "command": "mobiqon.ai.explain"
+        },
+        {
+          "command": "mobiqon.ai.fix"
+        },
+        {
+          "command": "mobiqon.ai.refactor"
+        },
+        {
+          "command": "mobiqon.ai.generate"
+        },
+        {
+          "command": "mobiqon.ai.tests"
+        },
+        {
+          "command": "mobiqon.ai.review"
+        },
+        {
+          "command": "mobiqon.ai.docs"
+        },
+        {
+          "command": "mobiqon.ai.buildError"
+        },
+        {
+          "command": "mobiqon.ai.setApiKey"
+        },
+        {
+          "command": "mobiqon.ai.clearApiKey"
+        },
+        {
+          "command": "mobiqon.testing.unit"
+        },
+        {
+          "command": "mobiqon.testing.integration"
+        },
+        {
+          "command": "mobiqon.testing.guide"
+        },
+        {
+          "command": "mobiqon.deploy.guide"
+        },
+        {
+          "command": "mobiqon.deploy.consoles"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "eslint src --ext ts",
+    "pretest": "npm run compile",
+    "test": "node ./out/test/runTest.js",
+    "test:unit": "node ./scripts/runUnitTests.js",
+    "test:all": "npm run test:unit && npm run test",
+    "package": "vsce package",
+    "package:pre": "npm run compile && vsce package"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.6",
+    "@types/node": "^20.11.0",
+    "@types/vscode": "^1.85.0",
+    "@typescript-eslint/eslint-plugin": "^8.77.0",
+    "@typescript-eslint/parser": "^8.77.0",
+    "@vscode/test-electron": "^2.3.9",
+    "@vscode/vsce": "^4.1.1",
+    "eslint": "^8.56.0",
+    "glob": "^15.0.17",
+    "mocha": "^12.0.3",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "which": "^4.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AnandShah10/Mobiqon.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AnandShah10/Mobiqon/issues"
+  },
+  "homepage": "https://github.com/AnandShah10/Mobiqon#readme",
+  "icon": "resources/icons/icon.png",
+  "galleryBanner": {
+    "color": "#4F46E5",
+    "theme": "dark"
+  }
+}
